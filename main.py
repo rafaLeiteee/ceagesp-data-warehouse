@@ -141,6 +141,10 @@ def main():
                 missing.append(group)
                 logger.warning('Group %s has latest date %s', group, latest_date)
                 continue
+            logger.info(
+                'Starting extraction for group: %s',
+                group
+            )
             group_records = scrape_group(driver, group, target_date)
             records.extend(group_records)
             logger.info('Extracted %s rows from %s', len(group_records), group)
