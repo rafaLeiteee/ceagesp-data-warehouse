@@ -1,0 +1,2 @@
+selenium>=4.20,<5
+supabase>=2,<3
